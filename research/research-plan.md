@@ -1,0 +1,20 @@
+# Research plan
+
+Prioritize competition relevance, then reliability and accessibility. Historical texts (Fabris, Capo Ferro, Giganti, Alfieri; later other traditions), contemporary HEMA coaching, elite sport fencing, competitive evidence, skill acquisition and psychology are parallel streams. Search Italian (scherma storica, spada), Spanish (esgrima histórica, destreza), Polish (szermierka historyczna, trening, szpada), French (AMHE, épée), German (historisches Fechten, Rapier), Hungarian and Russian. Do not equate national reputation with evidence about specific individuals or disciplines.
+
+Workflow: discover → check authorship and access rights → index exact URL, edition, language, source type and intended use → save lawfully accessible files in private Drive → record read status → review whole relevant section → create concise sourced notes → label transfer hypotheses and validate in sport practice. Do not treat search snippets as full-text review. Identify gaps before buying books.
+
+## Milestones
+1. Infrastructure and initial source catalogue.
+2. Collect and verify accessible originals, PDFs, scholarly papers, rules, and modern references.
+3. Read and compare key sources, focusing first on terminology, guards and the broader historical systems.
+4. Build competition-focused synthesis, with source locators and limitations.
+5. Establish personal baseline from actual sport results and consented footage; review with owner.
+6. Evaluate companion responses and training outcomes; revise based on evidence.
+
+## Open research questions
+- Which modern HEMA interpretations clarify the historical material and where do they disagree?
+- Which modern sport-fencing lessons plausibly transfer to two-weapon HEMA, and how would we test them?
+- What do successful rapier-and-dagger competitors actually demonstrate under differing rules? Avoid survivorship bias and overgeneralizing from edited clips.
+- What training programmes generate measurable improvements in competition, rather than satisfaction or isolated drill fluency?
+- Polish HEMA: find published coaching resources and interviews, verify relevance to rapier and dagger.

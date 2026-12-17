@@ -1,0 +1,2 @@
+# Knowledge base
+Build concise concept notes (terminology, historical systems, modern HEMA, modern sport fencing, skill acquisition and psychology) only after relevant sources have been read. Each entry should identify claim, source type, exact edition and locator, translation if applicable, evidence limitations and relevance to competition. Separate historical description, modern interpretation, documented competitive evidence and testable hypothesis. Do not turn an index into a purported reviewed knowledge base.
