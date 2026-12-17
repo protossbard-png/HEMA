@@ -4,6 +4,11 @@ Prioritize competition relevance, then reliability and accessibility. Historical
 
 Workflow: discover → check authorship and access rights → index exact URL, edition, language, source type and intended use → save lawfully accessible files in private Drive → record read status → review whole relevant section → create concise sourced notes → label transfer hypotheses and validate in sport practice. Do not treat search snippets as full-text review. Identify gaps before buying books.
 
+## Cross-system fundamentals and transfer
+Prioritize identifying principles that recur across independently developed historical traditions, modern HEMA and sport fencing. Distinguish (1) candidate fundamentals that appear to generalize across contexts, (2) context-dependent principles, and (3) school/system-specific methods. Recurrence is a reason to investigate, not proof of efficacy; check source independence and counterexamples. Historical objectives and assumptions, modern fencing rules and equipment, and different HEMA scoring systems must not be conflated. For each candidate, record source-specific support, disagreements, conditions, limitations on transfer, and a way to evaluate relevance in safe competitive rapier-and-dagger practice. Prioritize the strongest transferable fundamentals in the knowledge synthesis; retain completeness when teaching an agreed source.
+
+Initial candidates (not established conclusions): distance, timing, perception, anticipation, adaptability and the relationship between offence and defence. Organize source comparison around concepts rather than forcing different schools into one framework.
+
 ## Milestones
 1. Infrastructure and initial source catalogue.
 2. Collect and verify accessible originals, PDFs, scholarly papers, rules, and modern references.
