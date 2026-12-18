@@ -12,3 +12,6 @@ Source: Francisco Antonio de Ettenhard, *Compendio de los fundamentos de la verd
 **Interpretation:** the author prioritizes explicit conceptual terminology as a prerequisite. This is meaningful for source-led teaching, but this elementary geometrical excerpt does not demonstrate that any Destreza-specific guard, measure, or competitive method works. Do not infer agreement between Italian *misura* and Spanish concepts without reading their actual technical definitions. Search for a full legal edition and a translator's running commentary.
 
 This is an independent tradition candidate, not proof of independent discovery of fencing principles. [Transfer matrix](../fundamentals/transfer-matrix.md).
+
+## Contrasting historical pedagogy
+Fabris 1606, [To the Reader](https://wiktenauer.com/wiki/Salvator_Fabris) (Italian original transcribed by Michael Chidester; A.F. Johnson draft English translation, transcription by Chidester), acknowledges the centrality of geometry but deliberately avoids technical geometrical vocabulary for accessibility. Ettenhard treats such language as prerequisite to explanation. This is real convergence on the perceived relevance of geometry, coupled with disagreement on pedagogy; neither verifies a performance advantage. It also distinguishes technical terms needed to read a particular source from terminology necessary to compete.
