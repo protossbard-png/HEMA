@@ -1,0 +1,18 @@
+# Italian guard, measure and tempo: do not conflate authors
+
+**Status:** targeted passages from three primary works, two via online transcription/translation, one with original scan/OCR. Full books and plate captions remain unread. Original English paraphrases rather than quotations.
+
+| Source and exact locator | Authorial position, bounded | Distinction |
+|---|---|---|
+| [Fabris 1606](https://wiktenauer.com/wiki/Salvator_Fabris), Book I ch.10, *Che cosa sia tempo, et che cosa contratempo* (original Italian transcription, alongside English rendering) | Meaningful opportunity depends on distance and the relative duration of movements; motion too far away is not the same opportunity as motion within measure. Retreat and deliberate invitation are important exceptions. | Tempo is not merely a beat or reaction speed. Chapter explicitly relates the discussion to sword plus dagger. |
+| Fabris Book I ch.14 (online English heading concerning extended, straight, angled and withdrawn sword) | Extension can discourage approach, but involves fatigue and a risk of losing freedom of the blade. | Not a command that all guards should be extended; full chapter still to review. |
+| [Capo Ferro 1610](https://wiktenauer.com/wiki/Ridolfo_Capo_Ferro_da_Cagli), ch.X §§95–101, Italian transcription and Wilson/Swanger translation | A guard is a defensive posture, and the author elevates terza over the other numbered positions in his theoretical discussion. | His later practical definition of four principal hilt orientations (Definitions of some terms, definition of guard) acknowledges common nomenclature and differing schools. Distinguish his preferred defensive position from the existence of named positions. |
+| Capo Ferro §§48–49 (measure) | Three measures are connected to different time requirements; the narrowest can refer to the advanced weapon arm. | Compare with Alfieri: similar number of categories does not make their meanings identical. Translation note 9 flags a complication in the usage of narrow measure. |
+| [Alfieri 1640](alfieri-1640-foundations.md), Part I ch.V pp.13–14, ch.VIII pp.19–21 | Three named distances; he recognizes first and second as guards despite Capo Ferro's criticism and proposes *mista*. | Explicit disagreement, not independent confirmation. |
+
+## Modern interpretation and terminology teaching
+[MASHS syllabus](https://www.mashs.net/rapier), preface, lessons 1, 2 and 13–14, credits Tom Leoni's 2005 Fabris interpretation. The syllabus puts theoretical terms and single-sword guards before dagger work and identifies original plates 49–70 as the rapier-and-dagger guard scope. This is a modern curriculum derived from the same source, not independent validation. Do not use the listed plates as if individually examined.
+
+Working language for safe sporting observation: distinguish **hand orientation**, guard identity as named by the particular author, point direction, relative hand height, arm extension, foot arrangement and other weapon. Keep observation separate from tactical inference. Plain-English descriptors are convenient analytical labels, not necessarily period names. Avoid guessing an exact plate from a generic pose. Modern foil parry nomenclature or point-in-line is not a historical guard equivalence.
+
+**Teaching readiness:** bounded comparison only; for a specific historical guard, first retrieve the actual caption and plate, verify edition and translation, and identify what can actually be seen. Do not teach plate-specific applications until verified. [Alfieri note](alfieri-1640-foundations.md) / [transfer matrix](../fundamentals/transfer-matrix.md).

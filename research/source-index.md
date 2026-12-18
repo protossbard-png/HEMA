@@ -55,3 +55,6 @@ Status: identified/linked, not fully reviewed, unless noted. Use exact page/plat
 - [Leoni, Venetian Rapier](https://www.freelanceacademypress.com/venetianrapier_ebook.aspx) downloadable ebook; DRM unclear.
 - Leoni Fabris translation; no authorized digital edition verified.
 - Harmenberg Épée 2.6: print found, authorized digital version not verified; start with 2.0.
+
+## Synthesis status and rules references (18 December 2026)
+See [coverage ledger](coverage-ledger.md) for actual reading status; this discovery index does not imply full reading. Additional dated rules used for comparison only: [FIE Technical Rules December 2024](https://static.fie.org/uploads/37/185366-technical%20rules%20ang.pdf), t.90–92, and [FIE Material Rules October 2024](https://static.fie.org/uploads/34/172612-book%20m%20ang.pdf), p.84 B(b). London HEMA Open web rules accessed 18 Dec 2026 explicitly provisional for 2027. Verify current event rules before applying any finding.

@@ -1,0 +1,15 @@
+# Contemporary HEMA: curriculum lineage and sporting context
+
+## MASHS (modern interpretation)
+[Mid-Atlantic Society for Historic Swordsmanship rapier resources](https://www.mashs.net/rapier), preface and lessons 1–2, 13–14, accessed 18 Dec 2026. The syllabus is derived from Tom Leoni's 2005 Fabris translation, builds from single-weapon theory to dagger work, and indexes the historical plates. It can help organize reading; it does not validate historical techniques through competition data. Remaining lessons and drills not fully reviewed. No claims about the specific illustrations until independently examined. See [historical comparison](../historical/italian-guard-and-measure-comparison.md).
+
+## London HEMA Open and FIE: rule comparison, not advice on particular scoring actions
+- [London HEMA Open tournament rules](https://www.londonhemaopen.com/tournament-rules), accessed 18 Dec 2026, sections Summary / Rapier & Dagger, Exchange Rules, Doubles and afterblows. The page explicitly calls the 2027 rules provisional. Scoring varies by action and target; the rapier and dagger score differently. Weighted double and afterblow rules compare awarded point values, and a judge assesses whether a return is within the allowed action window. Referee halt must be respected. This is one event model, not all HEMA.
+- [FIE Technical Rules, Dec 2024](https://static.fie.org/uploads/37/185366-technical%20rules%20ang.pdf), arts. t.90–92 (pp.31–32); [Material Rules, Oct 2024](https://static.fie.org/uploads/34/172612-book%20m%20ang.pdf), scoring apparatus, épée B(b), p.84. Épée registers valid simultaneous touches on both sides according to a 40–50 ms device window/tolerance; valid double hits count against both competitors. It is point-only fencing. These are dated editions, not verified as the currently operative FIE rules.
+- Consequence: electrical timing, human judgement, weighted scores, allowed target/action types, second weapon and exchange reset all affect whether an observed sporting action succeeds. A sporting first touch, a judged clean exchange and an historical defensive claim are not synonyms.
+
+## French safety document
+FFAMHE, [Recommandations de sécurité pour les AMHE](https://ffamhe.fr/docs/FFAMHE_recommandation_securite_AMHE.pdf), version 2.0 (29 Sep 2017), pp.5–6 of 7; selected sections read. The federation differentiates practice with increasing speed, opposition and competitive pressure, and relates protective equipment to simulator and context. The rapier table includes companion weapons. It is historical guidance, not a substitute for current event and club rules or a qualified safety assessment. Never infer that lower protective standards are appropriate because a task is simplified.
+
+## Evidence and research gap
+No tournament outcomes or videos analysed here. Polish club website [CDSW](https://cdsw.pl/) confirms a historical sword sport offering, not evidence for a specific coaching method or national superiority. Seek explicit Polish teaching material and actual R&D bout datasets, with rule/date/version and sample selection. [Transfer matrix](../fundamentals/transfer-matrix.md).
